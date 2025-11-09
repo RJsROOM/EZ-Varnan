@@ -1,0 +1,40 @@
+{
+  "info": {
+    "name": "Varnan Contact API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Submit Contact Form",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Test user\", \"email\": \"rakshitjha05@gmail.com\", \"phone\": \"9335891414\", \"message\": \"This is a message\"}"
+        },
+        "url": {
+          "raw": "https://vernanbackend.ezlab.in/api/contact-us/",
+          "protocol": "https",
+          "host": [
+            "vernanbackend",
+            "ezlab",
+            "in"
+          ],
+          "path": [
+            "api",
+            "contact-us",
+            ""
+          ]
+        },
+        "description": "Submit a contact form with name, email, phone (optional), and message. Returns 200 on success."
+      },
+      "response": []
+    }
+  ]
+}
